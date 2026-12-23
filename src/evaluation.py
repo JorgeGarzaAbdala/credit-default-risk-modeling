@@ -17,3 +17,11 @@ def evaluate_model(model, X_data, y_true):
         'PR-AUC': auc(recall_curve, precision_curve)
     }
     return metrics
+
+
+def pr_auc_scorer(estimator, X, y):
+    y_probs = estimator.predict_proba(X)[:, 1]
+
+    precision, recall, _ = precision_recall_curve(y, y_probs)
+
+    return auc(recall, precision)
