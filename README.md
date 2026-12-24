@@ -174,7 +174,6 @@ credit-default-risk-modeling/
 │   └── evaluation.py        # Model evaluation functions
 │
 ├── .gitignore
-├── main.py
 ├── requirements.txt
 └── README.md
 ```
